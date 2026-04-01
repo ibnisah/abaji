@@ -1,0 +1,10 @@
+# Apache (optional) — enable mod_headers on your host for security headers
+<IfModule mod_headers.c>
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+DirectoryIndex index.html
+
+# Optional: ErrorDocument 404 /404.html

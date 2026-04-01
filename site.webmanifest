@@ -1,0 +1,18 @@
+{
+  "name": "Abaji Area Council",
+  "short_name": "Abaji AAC",
+  "description": "Official portal of Abaji Area Council, Federal Capital Territory, Nigeria.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f9f5ec",
+  "theme_color": "#0a3d1f",
+  "lang": "en-NG",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

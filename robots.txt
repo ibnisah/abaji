@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.abajiareacouncil.gov.ng/sitemap.xml
